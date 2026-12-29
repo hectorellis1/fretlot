@@ -8,8 +8,8 @@ from urllib.parse import urlencode
 from flask import Flask, abort, request
 from jinja2 import DictLoader, Environment
 
-EBAY_CAMPID = ""  # paste your eBay Partner Network campaign id
-AMAZON_TAG = ""  # paste your Amazon Associates tag, like fretlot-20
+EBAY_CAMPID = "5339296353"
+AMAZON_TAG = "fretlot-21"
 
 LISTINGS = [
     {"id": "tele-mex", "title": "Fender Player Telecaster, Butterscotch Blonde", "brand": "Fender", "kind": "Electric", "price": 465, "bids": 21, "ends": "18m", "condition": "Used — good", "ships": "Portland, OR", "note": "One replaced tuner. Neck is straight.", "query": "Fender Player Telecaster Butterscotch Blonde"},
