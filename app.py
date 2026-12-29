@@ -17,8 +17,8 @@ from urllib.parse import urlencode
 from flask import Flask, abort, request
 from jinja2 import DictLoader, Environment
 
-EBAY_CAMPID = ""  # paste your eBay Partner Network campaign id
-AMAZON_TAG = ""  # paste your Amazon Associates tag, like fretlot-21
+EBAY_CAMPID = "5339296353"
+AMAZON_TAG = "fretlot-21"
 
 # Reference photos of the model. These are not the seller's auction photos.
 PHOTOS = {
