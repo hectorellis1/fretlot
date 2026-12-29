@@ -192,14 +192,14 @@ def ebay(query: str) -> str:
         params["campid"] = EBAY_CAMPID
         params["mkcid"] = "1"
         params["toolid"] = "10001"
-    return "https://www.ebay.com/sch/i.html?" + urlencode(params)
+    return "https://www.ebay.co.uk/sch/i.html?" + urlencode(params)
 
 
 def amazon(query: str) -> str:
     params = {"k": query}
     if AMAZON_TAG:
         params["tag"] = AMAZON_TAG
-    return "https://www.amazon.com/s?" + urlencode(params)
+    return "https://www.amazon.co.uk/s?" + urlencode(params)
 
 
 def render(title: str, name: str, **context: object) -> str:
