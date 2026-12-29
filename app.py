@@ -128,7 +128,7 @@ LAYOUT = """
       <a href="/privacy">Disclosure</a>
     </nav>
   </header>
-  <div class="banner"><div class="wrap">Affiliate project. Demo listings until an eBay Partner Network campaign id is set in app.py. Buttons open eBay and Amazon.</div></div>
+  <div class="banner"><div class="wrap">Some links are affiliate links. If you buy after clicking one, Fretlot may earn a commission. You do not pay extra.</div></div>
   <div class="wrap">
     {{ body | safe }}
   </div>
